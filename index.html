@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio</title>
+
+    <!-- Styles-->
+    <link rel="stylesheet" href="./css/styles.css">
+
+    <!--fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+
+<body>
+
+    <section class="contenedor">
+        <div class="columna">
+            <div>
+                <img src="assests/images/Persona.jpg">
+                <h1>Sergio Andres Serrano Rivero</h1>
+                <h2>Información Personal</h2>
+                <h3 class="Edad"><strong>Edad:</strong> 25</h3>
+                <h3 class="Estado_Civil"><strong>Estado Civil:</strong> Soltero</h3>
+                <h3 class="Genero"><strong>Genero:</strong> Masculino</h3>
+            </div>
+
+            <section id="contacto" class="contact-section">
+                <h2>Contacto</h2>
+
+                <ul class="contact-list">
+                    <!-- WhatsApp (usa el número sin + ni espacios: ej. 573001234567) -->
+                    <li>
+                        <a href="https://wa.me/573001234567?text=Hola%20—%20te%20escribo%20desde%20tu%20portafolio"
+                            target="_blank" rel="noopener noreferrer" aria-label="Enviar mensaje por WhatsApp">
+                            <i class="fab fa-whatsapp whatsapp" aria-hidden="true"></i>
+                            <span class="contact-text">+57 3172999470</span>
+                        </a>
+                    </li>
+
+                    <!-- Email -->
+                    <li>
+                        <a href="mailto:correo@ejemplo.com?subject=Contacto%20desde%20portafolio"
+                            aria-label="Enviar correo">
+                            <i class="fas fa-envelope email" aria-hidden="true"></i>
+                            <span class="contact-text">sandres.0973@gmail.com</span>
+                        </a>
+                    </li>
+
+                    <!-- Ciudad -->
+                    <li>
+                        <i class="fas fa-city" aria-hidden="true"></i>
+                        <span class="contact-text">Santander</span>
+                    </li>
+
+                    <!-- País -->
+                    <li>
+                        <i class="fas fa-flag" aria-hidden="true"></i>
+                        <span class="contact-text">Colombia</span>
+                    </li>
+
+                    <!-- Dirección (link a Google Maps). Reemplaza y URL-encodea si tiene caracteres especiales -->
+                    <li>
+                        <i class="fas fa-home map" aria-hidden="true"></i>
+                        <span class="contact-text">CARRERA 8 N°61-53 TORRE 4 APT 808</span>
+                    </li>
+                </ul>
+            </section>
+        </div>
+
+
+        <div class="columna">
+            <div>
+                <h2>Información Academica</h2>
+                <h3 class="Basic_Primaria"><strong>Basica Primaria: </strong>Instituto Nacional de Educacion Media
+                    (INEM)</h3>
+                <h3 class="Secundaria"><strong>Secundaria: </strong>Colegio Tecnico Microempresarial el carmen</h3>
+                <h3 class="Tecnicos"><strong>Tecnicos: </strong>Servicio nacional de Aprendizaje (SENA)</h3>
+                <h3 class="Tecnologo"><strong>Tecnologo: </strong>Unidades Tecnologicas de Santander</h3>
+                <h3 class="Profesionales"><strong>Profesionales: </strong>En progreso</h3>
+            </div>
+
+            <div>
+                <h2>Proyectos Personales</h2>
+                <h3 class="Nombre_Proyecto"><strong>Nombre: </strong>PersistenciaBankTypeJson</h3>
+                <h3 class="Fecha_Proyect"><strong>Fecha: </strong>16/Agosto/2025</h3>
+                <h3 class="Stack"><strong>Stack Tecnologico: </strong>
+                    <p>Lenguaje: Python 3.10+
+
+                        Persistencia de datos: Archivos JSON (data/cuentas.json)
+
+                        Gestión de versiones: Git + GitHub
+
+                        Entorno de desarrollo recomendado: Visual Studio Code
+
+                        Control de dependencias: Librerías estándar de Python (json, os, time, random)</p>
+                </h3>
+                <h3 class="Descripcion"><strong>Descripcion: </strong>
+                    <p>Taller en Python para la gestión de cuentas bancarias con persistencia en archivos JSON.
+                        Permite crear cuentas, productos financieros, realizar operaciones de depósito/retiro, créditos,
+                        CDT, y registrar un historial de movimientos.
+                    </p>
+                </h3>
+                <h3 class="Respositorio"><strong>Respositorio:
+                    </strong> <a
+                        href="https://github.com/Sergio0973/PersistenciaBankTypeJson">https://github.com/Sergio0973/PersistenciaBankTypeJson</a>
+                </h3>
+                <h2 class="video">Video de presentacion</h2>
+                <video controls autoplay muted loop width="640" height="360">
+                    <source src="/assests/video/Sergio Andres Serrano Rivero -  VIDEO DE PRESENTACION.mp4" type="video/mp4">
+                    Tu navegador no soporta el elemento <code>video</code>.
+                </video>
+            </div>
+        </div>
+
+        <div class="columna">
+            <h2>Proyectos Empresariales</h2>
+            <h3 class="Nombre_Proyecto2"><strong>Nombre: </strong>SistemaBanco</h3>
+            <h3 class="Fecha_Proyect2"><strong>Fecha: </strong>13/08/2025</h3>
+            <h3 class="Stack2"><strong>Stack Tecnologivo: </strong>
+                <ul>
+                    <li>Lenguaje: Python 3</li>
+                    <li>Entorno de Desarrollo: Consola/Terminal</li>
+                </ul>
+            </h3>
+            <h3 class="Descripcion2"><strong>Descripcion: </strong>El programa simula un sistema bancario donde el
+                usuario puede:
+                <ul>
+                    <li>Crear cuentas y asignar productos (ahorros, corriente, CDT, Creditos)</li>
+                    <li>Registrar despositos y retiros</li>
+                    <li>Solicitar créditos con evaluacion de capacidad de pago</li>
+                    <li>Pagar cuotas de creditos activos</li>
+                    <li>Cancelar productos</li>
+                    <li>Redimir CDT calculando los intereses generados</li>
+                    <li>Toda la informacion se gestiona en memoria y se presenta en la consola, usando menus
+                        interactivos</li>
+                </ul>
+
+            </h3>
+            <h3 class="Respositorio"><strong>Respositorio:
+                </strong><a
+                    href="https://github.com/Sergio0973/SistemaBanco">https://github.com/Sergio0973/SistemaBanco</a>
+            </h3>
+
+            <h2>IDIOMAS</h2>
+            <h3 class="Nativo"><strong>Idioma Nativo: </strong> Español</h3>
+            <h3 class="Foraneo"><strong>Idioma Foraneo: </strong> Ingles</h3>
+            <h3 class="Lee_Nivel"><strong>Nivel de Ingles: </strong> A2</h3>
+            <h3 class="Escribe_Nivel"><strong>Escritura de nivel de Ingles: </strong> A2</h3>
+            <h3 class="Habla_Nivel"><strong>Habla de nivel de Ingles: </strong> A2</h3>
+
+            <h2>OTROS ESTUDIOS</h2>
+            <h3>Ninguno</h3>
+
+            <h2>Quien Soy</h2>
+            <h3 class="Quien_Soy">
+                <p> Soy Apasionado por la tecnología y el desarrollo de software con
+                    habilidades en múltiples lenguajes de programación y un
+                    enfoque orientado a la mejora continua. Busco oportunidades
+                    para aplicar mis conocimientos en proyectos desafiantes y
+                    crecer profesionalmente dentro del ámbito del desarrollo </p>
+            </h3>
+        </div>
+    </section>
+
+</body>
+
+</html>
