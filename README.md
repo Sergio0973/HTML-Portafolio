@@ -35,7 +35,7 @@ Este es un proyecto de portafolio personal desarrollado en HTML y CSS, ideal par
 Clona el repositorio:
 
 ```
-git clone <url-del-repositorio>
+git clone https://github.com/Sergio0973/HTML-Portafolio.git
 
 ```
 
